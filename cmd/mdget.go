@@ -13,8 +13,8 @@ import (
 )
 
 var (
-	version   = "0.1.0"
-	buildDate = "2026-04-20"
+	version   string
+	buildDate string
 )
 
 // Args defines the command-line arguments for mdget
@@ -107,4 +107,3 @@ func main() {
 	// Output Markdown to destination
 	fmt.Fprint(output, markdown)
 }
-

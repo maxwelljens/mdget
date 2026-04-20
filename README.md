@@ -80,10 +80,6 @@ returns an error, or the HTML‑to‑Markdown conversion fails for whatever reas
 
     go build ./cmd/mdget.go
 
-Or installed globally:
-
-    go install ./cmd/mdget.go
-
 ## Licence
 
 This project is licensed under [European Union Public Licence

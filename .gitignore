@@ -1,13 +1,11 @@
 # Binaries for programs and plugins
 mdget
-mdget*linux
-mdget*x86_64
-mdget*amd64
 *.exe
 *.exe~
 *.dll
 *.so
 *.dylib
+dist
 
 # Test binary, built with `go test -c`
 *.test
